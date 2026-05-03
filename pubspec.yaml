@@ -1,0 +1,63 @@
+name: website_advent_flutter
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  bf_theme:
+    git:
+      url: git@github.com:BOSSFEVER/bf_theme.git
+  http: ^1.2.2
+  url_launcher: ^6.3.1
+  font_awesome_flutter: ^11.0.0
+  youtube_player_iframe: ^5.2.0
+  flutter_native_splash: ^2.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/1/
+    - assets/2/
+    - assets/3/
+    - assets/4/
+    - assets/5/
+    - assets/6/
+    - assets/7/
+    - assets/8/
+    - assets/9/
+    - assets/10/
+    - assets/11/
+    - assets/12/
+    - assets/13/
+    - assets/14/
+    - assets/15/
+    - assets/16/
+    - assets/17/
+    - assets/18/
+    - assets/19/
+    - assets/20/
+    - assets/21/
+    - assets/22/
+    - assets/23/
+    - assets/24/
+    - assets/25/
+    - assets/26/
+    - assets/27/
+    - assets/28/
+    - assets/29/
+    - assets/30/
+    - assets/31/
+    - assets/32/
+    - assets/esc.png
